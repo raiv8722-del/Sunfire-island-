@@ -1,0 +1,8 @@
+{
+  "name": "Sunfire Island",
+  "description": "A vibrant tropical island battle royale adventure with selectable explorers, ancient sun shrines, supply drops, gloo walls, and dynamic safe zones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
